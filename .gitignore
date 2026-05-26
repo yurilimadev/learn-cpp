@@ -1,0 +1,5 @@
+#Ignorar Arquivos Objeto
+*.o
+*.obj
+
+
